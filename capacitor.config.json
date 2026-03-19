@@ -1,0 +1,31 @@
+{
+  "appId": "com.hurasatkum.attendance",
+  "appName": "حراساتكم - الحضور",
+  "webDir": "out",
+  "server": {
+    "androidScheme": "https"
+  },
+  "plugins": {
+    "Geolocation": {
+      "permissions": [
+        "location",
+        "locationAlways",
+        "locationWhenInUse"
+      ]
+    },
+    "Fingerprint": {
+      "permissions": [
+        "fingerprint"
+      ]
+    }
+  },
+  "android": {
+    "allowMixedContent": true,
+    "captureInput": true,
+    "webContentsDebuggingEnabled": false
+  },
+  "ios": {
+    "contentInset": "automatic",
+    "allowsLinkPreview": false
+  }
+}
